@@ -3,6 +3,7 @@ from collections import defaultdict
 from markupsafe import Markup
 
 from odoo import _, models
+from odoo.exceptions import AccessError
 
 
 class ResUsers(models.Model):
@@ -48,7 +49,11 @@ class ResUsers(models.Model):
     def _dnw_readable(self, records):
         """The records this user can read, with all their own companies switched on."""
         records = records.with_user(self).with_context(allowed_company_ids=self.company_ids.ids)
-        return records._filtered_access("read")
+        try:
+            records.check_access_rights("read")
+        except AccessError:
+            return records.browse()
+        return records._filter_access_rules("read")
 
     def _dnw_tell_about_activities(self, moved, lost):
         """One message to each new owner, and one note on the contact of the archived user."""

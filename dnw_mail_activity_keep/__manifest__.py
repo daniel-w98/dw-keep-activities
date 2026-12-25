@@ -1,6 +1,6 @@
 {
     "name": "Keep Activities",
-    "version": "19.0.1.0.0",
+    "version": "17.0.1.0.0",
     "summary": "When a user is archived, their open activities move to a colleague instead of being deleted",
     "category": "Productivity",
     "author": "Daniel Widjojo",
