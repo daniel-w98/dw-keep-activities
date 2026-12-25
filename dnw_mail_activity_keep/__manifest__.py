@@ -8,6 +8,6 @@
     "support": "hello@danielwidjojo.dev",
     "license": "LGPL-3",
     "depends": ["mail"],
-    "images": ["static/description/cover.png", "static/description/cover_screenshot.png"],
+    "images": ["static/description/cover.png"],
     "installable": True,
 }
