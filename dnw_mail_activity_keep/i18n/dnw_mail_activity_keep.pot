@@ -1,0 +1,68 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dnw_mail_activity_keep
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260817\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 03:32+0000\n"
+"PO-Revision-Date: 2026-12-25 03:32+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: dnw_mail_activity_keep
+#. odoo-python
+#: code:addons/dnw_mail_activity_keep/models/res_users.py:0
+msgid ""
+"%(name)s was archived. These open activities are now yours (%(count)s):"
+msgstr ""
+
+#. module: dnw_mail_activity_keep
+#. odoo-python
+#: code:addons/dnw_mail_activity_keep/models/res_users.py:0
+msgid "Activities of %s"
+msgstr ""
+
+#. module: dnw_mail_activity_keep
+#. odoo-python
+#: code:addons/dnw_mail_activity_keep/models/res_users.py:0
+msgid "And %s more."
+msgstr ""
+
+#. module: dnw_mail_activity_keep
+#. odoo-python
+#: code:addons/dnw_mail_activity_keep/models/res_users.py:0
+msgid "Deleted, because neither the creator nor you can read the record"
+msgstr ""
+
+#. module: dnw_mail_activity_keep
+#: model:ir.model.fields,field_description:dnw_mail_activity_keep.field_res_users__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: dnw_mail_activity_keep
+#: model:ir.model.fields,field_description:dnw_mail_activity_keep.field_res_users__id
+msgid "ID"
+msgstr ""
+
+#. module: dnw_mail_activity_keep
+#. odoo-python
+#: code:addons/dnw_mail_activity_keep/models/res_users.py:0
+msgid "Taken over from %s."
+msgstr ""
+
+#. module: dnw_mail_activity_keep
+#: model:ir.model,name:dnw_mail_activity_keep.model_res_users
+msgid "User"
+msgstr ""
+
+#. module: dnw_mail_activity_keep
+#. odoo-python
+#: code:addons/dnw_mail_activity_keep/models/res_users.py:0
+msgid "User archived. Open activities were handed over:"
+msgstr ""
