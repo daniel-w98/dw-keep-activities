@@ -1,7 +1,7 @@
 {
     "name": "Keep Activities",
     "version": "19.0.1.0.0",
-    "summary": "When a user is archived, their open activities move to a colleague instead of being deleted",
+    "summary": "Archive user, reassign activities: when a user is archived, their open activities move to a colleague instead of being deleted",
     "category": "Productivity",
     "author": "Daniel Widjojo",
     "website": "https://danielwidjojo.dev",
