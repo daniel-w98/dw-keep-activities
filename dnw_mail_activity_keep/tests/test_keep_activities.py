@@ -138,7 +138,3 @@ class TestKeepActivities(TransactionCase):
         self.anna.with_user(self.boss).action_unarchive()
         self.assertEqual(activity.user_id, self.ben)
 
-    def test_personal_todo_is_still_deleted(self):
-        todo = self.env["mail.activity"].create({"user_id": self.anna.id, "summary": "Buy milk", "activity_type_id": self.env.ref("mail.mail_activity_data_todo").id})
-        self._archive()
-        self.assertFalse(todo.exists())

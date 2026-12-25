@@ -1,4 +1,4 @@
-# Test report: Keep Activities, Odoo 19
+# Test report: Keep Activities, Odoo 18
 
 Date: 25 December 2026.
 

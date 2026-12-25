@@ -4,7 +4,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 19.0-20260817\n"
+"Project-Id-Version: Odoo Server 18.0-20260619\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-25 03:32+0000\n"
 "PO-Revision-Date: 2026-12-25 03:32+0000\n"
@@ -38,16 +38,6 @@ msgstr ""
 #. odoo-python
 #: code:addons/dnw_mail_activity_keep/models/res_users.py:0
 msgid "Deleted, because neither the creator nor you can read the record"
-msgstr ""
-
-#. module: dnw_mail_activity_keep
-#: model:ir.model.fields,field_description:dnw_mail_activity_keep.field_res_users__display_name
-msgid "Display Name"
-msgstr ""
-
-#. module: dnw_mail_activity_keep
-#: model:ir.model.fields,field_description:dnw_mail_activity_keep.field_res_users__id
-msgid "ID"
 msgstr ""
 
 #. module: dnw_mail_activity_keep

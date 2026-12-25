@@ -2,7 +2,7 @@
 
 ## Problem
 
-Anna leaves. She has open activities on customers: call this one, send that offer. You archive her user, and Odoo 19 deletes all of them. There is no message, and taking Anna out of the archive does not bring them back. We repeated this on Odoo 19, 18 and 17 before we built the module.
+Anna leaves. She has open activities on customers: call this one, send that offer. You archive her user, and Odoo 18 deletes all of them. There is no message, and taking Anna out of the archive does not bring them back. We repeated this on Odoo 19, 18 and 17 before we built the module.
 
 ## The module must
 
